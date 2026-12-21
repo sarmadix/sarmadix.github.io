@@ -104,12 +104,17 @@
       color: var(--text);
       border: 1px solid var(--border);
     }
+    .dl-group {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 12px;
+      margin-top: 20px;
+    }
     .btn-download {
       width: 100%;
       text-align: center;
-      margin-top: 18px;
-      padding: 14px 20px;
-      font-size: 1.05rem;
+      padding: 14px 16px;
+      font-size: 0.98rem;
     }
     .section-title {
       font-size: 1.25rem;
@@ -171,9 +176,17 @@
     }
     .note {
       text-align: center;
-      margin-top: 10px;
-      font-size: 0.82rem;
+      margin-top: 12px;
+      font-size: 0.84rem;
       color: var(--muted);
+    }
+    .alt-link {
+      display: block;
+      text-align: center;
+      margin-top: 8px;
+      font-size: 0.82rem;
+      color: var(--accent);
+      text-decoration: none;
     }
     footer {
       text-align: center;
@@ -215,7 +228,7 @@
     <h2 class="section-title">تطبيقاتنا</h2>
     <section class="card">
       <div class="app-head">
-        <div class="app-name">Sarmadix Video — v1.6.0</div>
+        <div class="app-name">Sarmadix Video — v1.7.5</div>
         <span class="status">متاح للتحميل الآن</span>
       </div>
       <p>
@@ -227,11 +240,24 @@
         <li>متابعة التنزيل في الخلفية عبر الإشعار</li>
         <li>اختيار مكان الحفظ ودعم ملف الكوكيز</li>
       </ul>
-      <a class="btn btn-primary btn-download"
-         href="https://github.com/sarmadix/sarmadix.github.io/releases/download/v1.6.0/SarmadixVideo-v1.6.0.apk">
-        تحميل مباشر (APK · 38 MB)
+      <div class="dl-group">
+        <a class="btn btn-primary btn-download"
+           href="https://www.mediafire.com/file/yihobei6smmc90s/sarmadixvideo-v1.7.5.apk/file"
+           target="_blank" rel="noopener">
+          تحميل للهواتف الحديثة (64-bit)
+        </a>
+        <a class="btn btn-secondary btn-download"
+           href="https://www.mediafire.com/file/ucqz411yzplecjo/sarmadixvideo-v1.7.5-arm32.apk/file"
+           target="_blank" rel="noopener">
+          تحميل للهواتف القديمة (32-bit)
+        </a>
+      </div>
+      <div class="note">تحميل مباشر بدون VPN — إذا لم يُثبّت إصدار 64-bit على جهازك، جرّب 32-bit.</div>
+      <a class="alt-link"
+         href="https://github.com/sarmadix/sarmadix.github.io/releases/tag/v1.6.0"
+         target="_blank" rel="noopener">
+        إصدار سابق موثّق على GitHub Releases (v1.6.0)
       </a>
-      <div class="note">مباشر من GitHub Releases — نسخة Uptodown قيد المراجعة وقريباً</div>
     </section>
 
     <footer>
