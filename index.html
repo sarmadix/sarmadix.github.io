@@ -3,289 +3,912 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sarmadix — تطبيقات مجانية 100%</title>
+  <title>Sarmadix — تطبيقات مجانية بدون إعلانات</title>
+  <meta name="description" content="متجر وتطبيقات Sarmadix الرسمية: تطبيقات أندرويد مجانية 100% بدون إعلانات وبدون اشتراكات." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
   <style>
     :root {
       --bg: #050807;
-      --card: #0c1411;
-      --border: #163026;
-      --accent: #00e676;
-      --accent-glow: rgba(0, 230, 118, 0.25);
-      --text: #f2f7f4;
-      --muted: #93a89d;
+      --bg-elevated: #0b110f;
+      --card: #0e1613;
+      --card-hover: #131f1a;
+      --border: rgba(34, 197, 94, 0.22);
+      --border-strong: rgba(34, 197, 94, 0.55);
+      --green: #22c55e;
+      --green-soft: #4ade80;
+      --green-glow: rgba(34, 197, 94, 0.25);
+      --text: #ecfdf5;
+      --muted: #94a39b;
+      --warning-bg: rgba(245, 158, 11, 0.08);
+      --warning-border: rgba(245, 158, 11, 0.35);
+      --warning-text: #fbbf24;
+      --radius: 18px;
     }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, Arial, sans-serif;
+      font-family: "Cairo", system-ui, -apple-system, sans-serif;
       background:
-        radial-gradient(circle at 50% 0%, rgba(0, 230, 118, 0.14), transparent 45%),
+        radial-gradient(ellipse 80% 45% at 50% -10%, rgba(34, 197, 94, 0.18), transparent 65%),
+        radial-gradient(circle at 90% 25%, rgba(16, 185, 129, 0.08), transparent 45%),
         var(--bg);
       color: var(--text);
-      line-height: 1.7;
       min-height: 100vh;
+      line-height: 1.65;
     }
-    .container {
-      max-width: 820px;
-      margin: 0 auto;
-      padding: 48px 20px 32px;
-    }
-    .hero {
-      text-align: center;
-      padding: 36px 0 42px;
-    }
-    .logo-badge {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 78px;
-      height: 78px;
-      border-radius: 22px;
-      background: linear-gradient(145deg, #0d1d17, #060b09);
-      border: 1px solid var(--border);
-      box-shadow: 0 0 36px var(--accent-glow);
-      margin-bottom: 20px;
-    }
-    h1 {
-      font-size: 2.5rem;
-      letter-spacing: 3px;
-      font-weight: 800;
-      margin-bottom: 12px;
-    }
-    .tagline {
-      font-size: 1.2rem;
-      color: var(--accent);
-      font-weight: 700;
-      margin-bottom: 10px;
-    }
-    .sub {
-      color: var(--muted);
-      font-size: 1rem;
-      max-width: 520px;
-      margin: 0 auto 24px;
-    }
-    .badges {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 28px;
-    }
-    .pill {
-      padding: 6px 14px;
-      border-radius: 999px;
-      border: 1px solid var(--border);
-      background: rgba(12, 20, 17, 0.9);
-      font-size: 0.9rem;
-      color: var(--text);
-    }
-    .cta-row {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-    .btn {
-      display: inline-block;
+
+    a {
+      color: inherit;
       text-decoration: none;
-      padding: 12px 24px;
-      border-radius: 12px;
-      font-weight: 700;
-      font-size: 0.95rem;
-      transition: transform 0.15s ease, opacity 0.15s ease;
     }
-    .btn:hover { transform: translateY(-2px); opacity: 0.92; }
-    .btn-primary {
-      background: var(--accent);
-      color: #03120a;
-      box-shadow: 0 0 24px var(--accent-glow);
-    }
-    .btn-secondary {
-      background: var(--card);
-      color: var(--text);
-      border: 1px solid var(--border);
-    }
-    .dl-group {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-      gap: 12px;
-      margin-top: 20px;
-    }
-    .btn-download {
+
+    .container {
       width: 100%;
-      text-align: center;
-      padding: 14px 16px;
-      font-size: 0.98rem;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
     }
-    .section-title {
-      font-size: 1.25rem;
-      margin: 34px 0 16px;
-      display: flex;
-      align-items: center;
-      gap: 10px;
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      background: rgba(5, 8, 7, 0.78);
+      border-bottom: 1px solid rgba(34, 197, 94, 0.12);
     }
-    .section-title::before {
-      content: "";
-      width: 4px;
-      height: 20px;
-      border-radius: 4px;
-      background: var(--accent);
-    }
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 24px;
-    }
-    .app-head {
+
+    .nav {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      flex-wrap: wrap;
       gap: 12px;
-      margin-bottom: 12px;
+      height: 68px;
     }
-    .app-name {
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 900;
+      font-size: 1.25rem;
+      letter-spacing: 0.4px;
+    }
+
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(145deg, #0d2618, #07120c);
+      border: 1px solid var(--border-strong);
+      color: var(--green-soft);
       font-size: 1.35rem;
-      font-weight: 800;
+      box-shadow: 0 0 18px var(--green-glow);
     }
-    .status {
-      font-size: 0.82rem;
-      padding: 4px 12px;
-      border-radius: 999px;
-      background: rgba(0, 230, 118, 0.12);
-      color: var(--accent);
-      border: 1px solid rgba(0, 230, 118, 0.35);
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
     }
-    .card p {
+
+    .nav-link {
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      font-weight: 700;
       color: var(--muted);
+      transition: all 0.2s ease;
+    }
+
+    .nav-link:hover {
+      color: var(--text);
+      background: rgba(34, 197, 94, 0.08);
+    }
+
+    .nav-tg {
+      background: rgba(34, 197, 94, 0.14);
+      color: var(--green-soft);
+      border: 1px solid var(--border);
+    }
+
+    .nav-tg:hover {
+      background: rgba(34, 197, 94, 0.24);
+      border-color: var(--border-strong);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 58px 0 36px;
+      text-align: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 16px;
+      border-radius: 999px;
+      background: rgba(34, 197, 94, 0.1);
+      border: 1px solid var(--border);
+      color: var(--green-soft);
+      font-size: 0.88rem;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+
+    .hero-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--green);
+      box-shadow: 0 0 10px var(--green);
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      font-weight: 900;
+      line-height: 1.25;
       margin-bottom: 14px;
     }
-    .features {
-      list-style: none;
+
+    .hero h1 span {
+      color: var(--green-soft);
+      text-shadow: 0 0 28px rgba(34, 197, 94, 0.35);
+    }
+
+    .hero p {
+      max-width: 650px;
+      margin: 0 auto 28px;
+      color: var(--muted);
+      font-size: 1.06rem;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 38px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 12px;
+      font-weight: 800;
+      font-size: 0.96rem;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform 0.18s ease, box-shadow 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #22c55e, #16a34a);
+      color: #031108;
+      box-shadow: 0 8px 24px rgba(34, 197, 94, 0.3);
+    }
+
+    .btn-primary:hover {
+      box-shadow: 0 12px 30px rgba(34, 197, 94, 0.45);
+    }
+
+    .btn-outline {
+      background: var(--bg-elevated);
+      color: var(--green-soft);
+      border-color: var(--border);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--border-strong);
+      background: rgba(34, 197, 94, 0.08);
+    }
+
+    /* Stats */
+    .stats {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-      gap: 10px;
-      color: var(--text);
-      font-size: 0.93rem;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      max-width: 820px;
+      margin: 0 auto;
     }
-    .features li {
-      padding: 10px 12px;
-      background: rgba(255, 255, 255, 0.02);
-      border: 1px solid var(--border);
-      border-radius: 10px;
+
+    .stat-box {
+      background: rgba(14, 22, 19, 0.85);
+      border: 1px solid rgba(34, 197, 94, 0.14);
+      border-radius: 14px;
+      padding: 16px 12px;
     }
-    .note {
-      text-align: center;
-      margin-top: 12px;
+
+    .stat-value {
+      font-size: 1.55rem;
+      font-weight: 900;
+      color: var(--green-soft);
+      line-height: 1.2;
+    }
+
+    .stat-label {
       font-size: 0.84rem;
       color: var(--muted);
+      margin-top: 2px;
     }
-    .disclaimer {
-      text-align: center;
-      margin-top: 10px;
-      padding: 10px 12px;
-      border-radius: 10px;
-      background: rgba(255, 255, 255, 0.03);
+
+    /* Controls (Search + Filter) */
+    .catalog-section {
+      padding: 46px 0 28px;
+    }
+
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 22px;
+    }
+
+    .section-head h2 {
+      font-size: 1.55rem;
+      font-weight: 900;
+    }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      width: 100%;
+    }
+
+    .search-box {
+      flex: 1;
+      min-width: 220px;
+      position: relative;
+    }
+
+    .search-box input {
+      width: 100%;
+      padding: 12px 16px 12px 42px;
+      border-radius: 12px;
       border: 1px solid var(--border);
-      font-size: 0.8rem;
-      color: var(--muted);
+      background: var(--bg-elevated);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.95rem;
+      outline: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
     }
-    .alt-link {
-      display: block;
-      text-align: center;
-      margin-top: 10px;
-      font-size: 0.82rem;
-      color: var(--accent);
-      text-decoration: none;
+
+    .search-box input:focus {
+      border-color: var(--border-strong);
+      box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.14);
     }
-    footer {
-      text-align: center;
-      margin-top: 52px;
-      padding-top: 22px;
-      border-top: 1px solid var(--border);
+
+    .search-icon {
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      transform: translateY(-50%);
       color: var(--muted);
+      pointer-events: none;
+      font-size: 1rem;
+    }
+
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-btn {
+      padding: 9px 16px;
+      border-radius: 999px;
+      background: var(--bg-elevated);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filter-btn:hover {
+      color: var(--text);
+      border-color: var(--border);
+    }
+
+    .filter-btn.active {
+      background: rgba(34, 197, 94, 0.16);
+      color: var(--green-soft);
+      border-color: var(--border-strong);
+      box-shadow: 0 0 14px rgba(34, 197, 94, 0.18);
+    }
+
+    /* Notice Banner */
+    .notice {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 14px 18px;
+      margin: 18px 0 26px;
+      border-radius: 14px;
+      background: var(--warning-bg);
+      border: 1px solid var(--warning-border);
+      color: #fde68a;
+      font-size: 0.92rem;
+    }
+
+    .notice strong {
+      color: var(--warning-text);
+    }
+
+    .notice a {
+      color: var(--green-soft);
+      text-decoration: underline;
+      font-weight: 700;
+    }
+
+    /* Apps Grid */
+    .apps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 18px;
+    }
+
+    .app-card {
+      background: linear-gradient(180deg, var(--card), #0a100d);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .app-card::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--green), transparent);
+      opacity: 0.5;
+    }
+
+    .app-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--border-strong);
+      box-shadow: 0 18px 36px rgba(0, 0, 0, 0.45), 0 0 22px rgba(34, 197, 94, 0.12);
+    }
+
+    .app-card.soon {
+      border-style: dashed;
+      background: rgba(11, 17, 15, 0.65);
+    }
+
+    .app-top {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .app-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 15px;
+      display: grid;
+      place-items: center;
+      font-size: 1.7rem;
+      background: linear-gradient(145deg, #102b1c, #09150f);
+      border: 1px solid var(--border);
+      flex-shrink: 0;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+    }
+
+    .app-title-wrap {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .app-title-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .app-title {
+      font-size: 1.25rem;
+      font-weight: 900;
+      color: var(--text);
+    }
+
+    .version-badge {
+      font-size: 0.76rem;
+      font-weight: 800;
+      padding: 2px 9px;
+      border-radius: 999px;
+      background: rgba(34, 197, 94, 0.16);
+      color: var(--green-soft);
+      border: 1px solid rgba(34, 197, 94, 0.35);
+    }
+
+    .version-badge.new {
+      background: rgba(56, 189, 248, 0.16);
+      color: #7dd3fc;
+      border-color: rgba(56, 189, 248, 0.4);
+    }
+
+    .version-badge.soon-badge {
+      background: rgba(148, 163, 155, 0.15);
+      color: var(--muted);
+      border-color: rgba(148, 163, 155, 0.3);
+    }
+
+    .app-subtitle {
       font-size: 0.88rem;
+      color: var(--muted);
     }
-    footer a { color: var(--accent); text-decoration: none; }
+
+    .app-desc {
+      color: #cbd5d0;
+      font-size: 0.95rem;
+    }
+
+    .features {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .pill {
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      color: #bbf7d0;
+    }
+
+    .downloads {
+      margin-top: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      padding-top: 8px;
+    }
+
+    .dl-btn {
+      width: 100%;
+      padding: 11px 16px;
+      border-radius: 12px;
+      font-size: 0.93rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      transition: all 0.18s ease;
+    }
+
+    .dl-btn.primary {
+      background: linear-gradient(135deg, #22c55e, #16a34a);
+      color: #031108;
+    }
+
+    .dl-btn.primary:hover {
+      filter: brightness(1.08);
+      transform: translateY(-1px);
+    }
+
+    .dl-btn.secondary {
+      background: rgba(34, 197, 94, 0.08);
+      color: var(--green-soft);
+      border: 1px solid var(--border);
+    }
+
+    .dl-btn.secondary:hover {
+      background: rgba(34, 197, 94, 0.16);
+      border-color: var(--border-strong);
+    }
+
+    .dl-meta {
+      font-size: 0.78rem;
+      opacity: 0.85;
+      font-weight: 700;
+    }
+
+    .empty-state {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 40px 16px;
+      color: var(--muted);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+    }
+
+    /* Promises */
+    .promises {
+      padding: 42px 0 24px;
+    }
+
+    .promises-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .promise-card {
+      background: var(--bg-elevated);
+      border: 1px solid rgba(34, 197, 94, 0.14);
+      border-radius: 16px;
+      padding: 20px;
+    }
+
+    .promise-card h3 {
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--green-soft);
+      margin-bottom: 6px;
+    }
+
+    .promise-card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 52px;
+      padding: 28px 0 36px;
+      border-top: 1px solid rgba(34, 197, 94, 0.14);
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .footer-links a {
+      padding: 7px 14px;
+      border-radius: 10px;
+      background: var(--bg-elevated);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      color: var(--text);
+      font-weight: 700;
+      font-size: 0.88rem;
+      transition: all 0.2s ease;
+    }
+
+    .footer-links a:hover {
+      border-color: var(--border-strong);
+      color: var(--green-soft);
+    }
+
+    @media (max-width: 720px) {
+      .stats {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .promises-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .nav-link.hide-mobile {
+        display: none;
+      }
+
+      .hero {
+        padding-top: 38px;
+      }
+
+      .apps-grid {
+        grid-template-columns: 1fr;
+      }
+    }
   </style>
 </head>
 <body>
-  <div class="container">
-    <header class="hero">
-      <div class="logo-badge">
-        <svg width="46" height="46" viewBox="0 0 64 64" fill="none">
-          <path d="M18 32c0-6 4.5-10 10-10 6.5 0 10 10 16 10 5.5 0 10-4 10-10s-4.5-10-10-10c-6.5 0-10 10-16 10-5.5 0-10 4-10 10z"
-                stroke="#00e676" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" transform="translate(-4, 10)"/>
-        </svg>
-      </div>
-      <h1>SARMADIX</h1>
-      <div class="tagline">تطبيقات مجانية 100%. بلا إعلانات. بلا اشتراكات.</div>
-      <p class="sub">
-        نبني أدوات عملية تحترم وقتك وخصوصيتك — نحكم على أنفسنا بالأفعال لا بالكلام.
-      </p>
-      <div class="badges">
-        <span class="pill">مجاني 100%</span>
-        <span class="pill">0 إعلانات</span>
-        <span class="pill">0 اشتراكات</span>
-        <span class="pill">+200 تحميل</span>
-      </div>
-      <div class="cta-row">
-        <a class="btn btn-primary" href="https://x.com/Sarmadix_" target="_blank" rel="noopener">تابعنا على X</a>
-        <a class="btn btn-secondary" href="mailto:sarmadix.official@gmail.com">تواصل معنا</a>
-      </div>
-    </header>
-
-    <h2 class="section-title">تطبيقاتنا</h2>
-    <section class="card">
-      <div class="app-head">
-        <div class="app-name">Sarmadix Video — v1.9.1</div>
-        <span class="status">أحدث إصدار · متاح الآن</span>
-      </div>
-      <p>
-        تطبيق أندرويد مجاني بالكامل لتنزيل الفيديوهات والصوتيات للاستخدام الشخصي بسرعة وبساطة، بواجهة داكنة أنيقة بالعربية والإنجليزية.
-      </p>
-      <ul class="features">
-        <li>المكتبة المدمجة وتشغيل الملفات أوفلاين</li>
-        <li>عرض حجم الملف قبل التحميل + صيغة M4A و MP3</li>
-        <li>تنزيل بالرابط المباشر والمتصفح المدمج</li>
-        <li>التعرّف على الأغنية داخل التطبيق</li>
-        <li>دعم روابط تلغرام العامة</li>
-        <li>دعم العربية والإنجليزية وإشعار اكتمال التنزيل</li>
-      </ul>
-      <div class="dl-group">
-        <a class="btn btn-primary btn-download"
-           href="https://www.mediafire.com/file/0e6ckjj0sf1j3a2/sarmadixvideo-v1.9.1.apk/file"
-           target="_blank" rel="noopener">
-          تحميل للهواتف الحديثة (Android 9+)
-        </a>
-        <a class="btn btn-secondary btn-download"
-           href="https://www.mediafire.com/file/e500iktfibrzpqs/sarmadixvideo-v1.9.1-arm32.apk/file"
-           target="_blank" rel="noopener">
-          تحميل للهواتف القديمة (32-bit)
-        </a>
-      </div>
-      <div class="note">تحميل مباشر بدون VPN — إذا لم يُثبّت إصدار Android 9+ على جهازك، جرّب نسخة 32-bit.</div>
-      <div class="disclaimer">
-        ملاحظة شفافة: أي إعلان يظهر داخل صفحة MediaFire هو من موقع الاستضافة نفسه وليس من Sarmadix — تطبيقنا مجاني 100% وخالٍ من الإعلانات تماماً.
-      </div>
-      <a href="https://t.me/sarmadix0" target="_blank" rel="noopener"
-   style="display:inline-flex;align-items:center;gap:8px;padding:12px 22px;
-          background:#0f1713;color:#22c55e;border:1px solid #22c55e;
-          border-radius:10px;text-decoration:none;font-weight:bold;
-          box-shadow:0 0 12px rgba(34,197,94,0.25);">
-  انضم لقناة تلغرام (تنزيل مباشر)
-</a>
-      <a class="alt-link"
-         href="https://github.com/sarmadix/sarmadix.github.io/releases/tag/v1.6.0"
-         target="_blank" rel="noopener">
-        إصدار سابق موثّق على GitHub Releases (v1.6.0)
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#top">
+        <span class="brand-mark">♾</span>
+        <span>Sarmadix</span>
       </a>
+      <nav class="nav-actions">
+        <a class="nav-link hide-mobile" href="#apps">التطبيقات</a>
+        <a class="nav-link hide-mobile" href="#why">لماذا نحن</a>
+        <a class="nav-link nav-tg" href="https://t.me/sarmadix0" target="_blank" rel="noopener">قناة تلغرام</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero">
+      <div class="hero-badge">
+        <span class="hero-dot"></span>
+        <span>شركة تطبيقات مستقلة • مجانية بالكامل</span>
+      </div>
+      <h1>تطبيقات نظيفة… <span>بدون إعلانات</span> وبدون اشتراكات</h1>
+      <p>
+        الموقع الرسمي لتحميل تطبيقات <strong>Sarmadix</strong> لأندرويد مباشرة.
+        نبني أدوات وألعاباً خفيفة وسريعة تحترم وقتك وهاتفك وتعمل بأعلى كفاءة حتى على الأجهزة الأقدم.
+      </p>
+      <div class="hero-buttons">
+        <a href="#apps" class="btn btn-primary">تصفّح التطبيقات ↓</a>
+        <a href="https://t.me/sarmadix0" target="_blank" rel="noopener" class="btn btn-outline">انضم لقناة تلغرام (تنزيل مباشر)</a>
+      </div>
+
+      <div class="stats">
+        <div class="stat-box">
+          <div class="stat-value">+246</div>
+          <div class="stat-label">تحميل موثّق</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-value" id="apps-count">2</div>
+          <div class="stat-label">تطبيقات متاحة الآن</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-value">0</div>
+          <div class="stat-label">إعلانات مزعجة</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-value">0$</div>
+          <div class="stat-label">اشتراكات أو رسوم</div>
+        </div>
+      </div>
     </section>
 
-    <footer>
-      <p>© 2026 Sarmadix — جميع الحقوق محفوظة</p>
-      <p><a href="mailto:sarmadix.official@gmail.com">sarmadix.official@gmail.com</a></p>
-    </footer>
-  </div>
+    <section id="apps" class="catalog-section">
+      <div class="section-head">
+        <h2>مكتبة تطبيقات Sarmadix</h2>
+      </div>
+
+      <div class="controls">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="ابحث عن تطبيق أو ميزة..." aria-label="ابحث عن تطبيق" />
+          <span class="search-icon">🔍</span>
+        </div>
+        <div class="filters" role="tablist" aria-label="تصنيف التطبيقات">
+          <button class="filter-btn active" data-filter="all">الكل</button>
+          <button class="filter-btn" data-filter="tools">وسائط وأدوات</button>
+          <button class="filter-btn" data-filter="games">ألعاب</button>
+          <button class="filter-btn" data-filter="soon">قريباً</button>
+        </div>
+      </div>
+
+      <div class="notice">
+        <span>ℹ️</span>
+        <div>
+          <strong>تنويه شفافية:</strong>
+          صفحات التحميل على <strong>MediaFire</strong> تعرض إعلاناتها المنبثقة الخاصة (وليست من تطبيقات Sarmadix).
+          تطبيقاتنا نفسها خالية تماماً من الإعلانات. للتنزيل المباشر بدون أي نوافذ،
+          <a href="https://t.me/sarmadix0" target="_blank" rel="noopener">انضم لقناتنا على تلغرام</a>.
+        </div>
+      </div>
+
+      <div class="apps-grid" id="appsGrid"></div>
+    </section>
+
+    <section id="why" class="promises">
+      <div class="promises-grid">
+        <div class="promise-card">
+          <h3>🚫 صفر إعلانات</h3>
+          <p>لا إعلانات منبثقة، لا بانرات، ولا انتظار إجباري داخل أي تطبيق من Sarmadix.</p>
+        </div>
+        <div class="promise-card">
+          <h3>⚡ خفيفة وتعمل على الجميع</h3>
+          <p>نهتم بالأجهزة الحديثة والقديمة على حد سواء (مثل نسخ ARM32 والألعاب الأوفلاين الخفيفة).</p>
+        </div>
+        <div class="promise-card">
+          <h3>🔄 تحديثات مبنية على رأيكم</h3>
+          <p>كل ميزة أو إصلاح نضيفه مستلهم من ملاحظات المستخدمين عبر الإيميل وقناة تلغرام.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© 2026 <strong>Sarmadix</strong> — حيدره علي خضر. جميع الحقوق محفوظة.</div>
+      <div class="footer-links">
+        <a href="https://t.me/sarmadix0" target="_blank" rel="noopener">تلغرام</a>
+        <a href="https://x.com/Sarmadix_" target="_blank" rel="noopener">X / تويتر</a>
+        <a href="mailto:sarmadix.official@gmail.com">sarmadix.official@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // =========================================================================
+    // لإضافة تطبيق جديد مستقبلاً: انسخ أي عنصر {} داخل القائمة وأضفه هنا!
+    // =========================================================================
+    const APPS = [
+      {
+        id: "sarmadix-arcade",
+        name: "Sarmadix Arcade",
+        subtitle: "ألعاب كلاسيكية وألغاز وأركيد • أوفلاين",
+        category: "games",
+        icon: "🎮",
+        version: "v1.1.0",
+        badgeText: "جديد",
+        badgeClass: "new",
+        description:
+          "19 لعبة كلاسيكية وأركيد وألغاز في تطبيق واحد خفيف يعمل 100% بدون إنترنت: تيتريس، حرب الفضاء، 2048، سودوكو، الدودة، تكسير الطوب، كاسحة الألغام، أربعة في صف، والمزيد.",
+        features: ["19 لعبة", "100% أوفلاين", "المفضلة وتصنيفات", "حفظ أعلى نتيجة", "بدون إعلانات"],
+        downloads: [
+          {
+            label: "تحميل APK (v1.1.0)",
+            meta: "MediaFire",
+            url: "https://www.mediafire.com/file/gouxny9d6nuh1s8/Sarmadix-Arcade-1.1.0.apk/file",
+            primary: true
+          }
+        ]
+      },
+      {
+        id: "sarmadix-video",
+        name: "Sarmadix Video",
+        subtitle: "تنزيل الفيديو والصوت • مكتبة أوفلاين",
+        category: "tools",
+        icon: "📥",
+        version: "v1.9.1",
+        badgeText: "الأكثر تحميلاً",
+        badgeClass: "",
+        description:
+          "تنزيل الفيديوهات والصوتيات (MP3 / M4A) مع عرض الحجم التقريبي لكل جودة، مكتبة مدمجة للمشاهدة بدون إنترنت، وضع متصفح مدمج، دعم العربية والإنجليزية، ودعم روابط تلغرام العامة.",
+        features: ["مكتبة أوفلاين", "MP3 & M4A", "عربي / English", "بدون إعلانات", "دعم الهواتف القديمة"],
+        downloads: [
+          {
+            label: "أندرويد 9 فأحدث (64-bit)",
+            meta: "49.7 MB",
+            url: "https://www.mediafire.com/file/0e6ckjj0sf1j3a2/sarmadixvideo-v1.9.1.apk/file",
+            primary: true
+          },
+          {
+            label: "الهواتف الأقدم (32-bit / ARM32)",
+            meta: "68.5 MB",
+            url: "https://www.mediafire.com/file/e500iktfibrzpqs/sarmadixvideo-v1.9.1-arm32.apk/file",
+            primary: false
+          }
+        ]
+      },
+      {
+        id: "next-app",
+        name: "تطبيق Sarmadix القادم",
+        subtitle: "قيد التخطيط • شاركنا فكرتك",
+        category: "soon",
+        icon: "♾",
+        version: "قريباً",
+        badgeText: "قريباً",
+        badgeClass: "soon-badge",
+        soon: true,
+        description:
+          "نحن مستمرون ببناء أدوات وألعاب جديدة مجانية 100% وبدون أي إعلانات. عندك فكرة تطبيق تتمنى يكون موجود؟ ابعتها لنا على قناة التلغرام أو الإيميل.",
+        features: ["مجاني 100%", "بدون إعلانات", "بدون اشتراكات"],
+        downloads: [
+          {
+            label: "اقترح فكرتك على تلغرام",
+            meta: "@sarmadix0",
+            url: "https://t.me/sarmadix0",
+            primary: false
+          }
+        ]
+      }
+    ];
+
+    const grid = document.getElementById("appsGrid");
+    const searchInput = document.getElementById("searchInput");
+    const filterButtons = document.querySelectorAll(".filter-btn");
+    const appsCountEl = document.getElementById("apps-count");
+
+    let activeFilter = "all";
+    let searchQuery = "";
+
+    // تحديث عدّاد التطبيقات المتاحة تلقائياً
+    appsCountEl.textContent = APPS.filter((a) => !a.soon).length;
+
+    function renderApps() {
+      const q = searchQuery.trim().toLowerCase();
+      const filtered = APPS.filter((app) => {
+        const matchesCategory = activeFilter === "all" || app.category === activeFilter;
+        const haystack = [app.name, app.subtitle, app.description, ...(app.features || [])]
+          .join(" ")
+          .toLowerCase();
+        const matchesSearch = !q || haystack.includes(q);
+        return matchesCategory && matchesSearch;
+      });
+
+      if (!filtered.length) {
+        grid.innerHTML = `<div class="empty-state">ما لقينا تطبيق يطابق بحثك حالياً. جرّب كلمة ثانية أو اختر "الكل".</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered
+        .map(
+          (app) => `
+        <article class="app-card ${app.soon ? "soon" : ""}">
+          <div class="app-top">
+            <div class="app-icon">${app.icon}</div>
+            <div class="app-title-wrap">
+              <div class="app-title-row">
+                <h3 class="app-title">${app.name}</h3>
+                <span class="version-badge ${app.badgeClass}">${app.badgeText || app.version}</span>
+              </div>
+              <div class="app-subtitle">${app.subtitle}</div>
+            </div>
+          </div>
+          <p class="app-desc">${app.description}</p>
+          <div class="features">
+            ${(app.features || []).map((f) => `<span class="pill">${f}</span>`).join("")}
+          </div>
+          <div class="downloads">
+            ${(app.downloads || [])
+              .map(
+                (dl) => `
+              <a class="dl-btn ${dl.primary ? "primary" : "secondary"}" href="${dl.url}" target="_blank" rel="noopener">
+                <span>${dl.label}</span>
+                <span class="dl-meta">${dl.meta}</span>
+              </a>`
+              )
+              .join("")}
+          </div>
+        </article>`
+        )
+        .join("");
+    }
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        filterButtons.forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeFilter = btn.dataset.filter;
+        renderApps();
+      });
+    });
+
+    searchInput.addEventListener("input", (e) => {
+      searchQuery = e.target.value;
+      renderApps();
+    });
+
+    renderApps();
+  </script>
 </body>
 </html>
