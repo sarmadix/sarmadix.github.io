@@ -670,11 +670,11 @@
 
       <div class="stats">
         <div class="stat-box">
-          <div class="stat-value">+282</div>
+          <div class="stat-value">+377</div>
           <div class="stat-label">تحميل موثّق</div>
         </div>
         <div class="stat-box">
-          <div class="stat-value" id="apps-count">2</div>
+          <div class="stat-value" id="apps-count">3</div>
           <div class="stat-label">تطبيقات متاحة الآن</div>
         </div>
         <div class="stat-box">
@@ -754,21 +754,42 @@
     // =========================================================================
     const APPS = [
       {
+        id: "sarmadix-text",
+        name: "Sarmadix Text",
+        subtitle: "محرر نصوص وأكواد خفيف • أوفلاين",
+        category: "tools",
+        icon: "📝",
+        version: "v1.0.0",
+        badgeText: "جديد v1.0.0",
+        badgeClass: "new",
+        description:
+          "محرر نصوص وأكواد مجاني بالكامل و100% أوفلاين: تبويبات متعددة، حفظ بامتدادات حقيقية (.py, .html, .json, .md...)، تلوين أكواد، أرقام أسطر، تبديل RTL/LTR، بحث واستبدال، معاينة، وحفظ تلقائي.",
+        features: ["تلوين أكواد", "RTL / LTR", "تبويبات متعددة", "100% أوفلاين", "بدون إعلانات"],
+        downloads: [
+          {
+            label: "تحميل APK (v1.0.0)",
+            meta: "MediaFire",
+            url: "https://www.mediafire.com/file/uun2uvf35lyjf7l/SarmadixText-1.0.0-release.apk/file",
+            primary: true
+          }
+        ]
+      },
+      {
         id: "sarmadix-arcade",
         name: "Sarmadix Arcade",
         subtitle: "28 لعبة كلاسيكية وألغاز وأركيد • أوفلاين",
         category: "games",
         icon: "🎮",
         version: "v1.3.0",
-        badgeText: "تحديث v1.3.0",
-        badgeClass: "new",
+        badgeText: "218 KB فقط",
+        badgeClass: "",
         description:
           "28 لعبة كاملة في تطبيق واحد بدون إنترنت وبدون إعلانات: الشطرنج، الداما، سوليتير، كلمات متقاطعة، تيتريس، 2048، سودوكو، كاسحة الألغام، حرب الفضاء، الرماية، كرة السلة والمزيد — مع تحديات يومية، إنجازات، مستويات XP، 4 ثيمات، عربي/إنجليزي، ووضع لاعبين!",
-        features: ["28 لعبة", "100% أوفلاين", "وضع لاعبين 2P", "تحديات يومية وXP", "بدون إعلانات"],
+        features: ["28 لعبة", "218 KB فقط", "وضع لاعبين 2P", "تحديات يومية وXP", "بدون إعلانات"],
         downloads: [
           {
             label: "تحميل APK (v1.3.0)",
-            meta: "MediaFire",
+            meta: "218.5 KB",
             url: "https://www.mediafire.com/file/o4swhdh76z1tc9g/Sarmadix-Arcade-1.3.0+(1).apk/file",
             primary: true
           }
@@ -781,7 +802,7 @@
         category: "tools",
         icon: "📥",
         version: "v1.9.2",
-        badgeText: "تحديث v1.9.2",
+        badgeText: "الأكثر تحميلاً",
         badgeClass: "",
         description:
           "تنزيل الفيديوهات والصوتيات (MP3 / M4A) مع مكتبة أوفلاين مطوّرة: بحث فوري بالاسم، فلترة (فيديو/صوت)، ترتيب حسب التاريخ والحجم، عرض المدة الزمنية، خيارات الضغط المطوّل، ومشغّل مدمج بالأسفل.",
@@ -789,31 +810,31 @@
         downloads: [
           {
             label: "أندرويد 9 فأحدث (64-bit)",
-            meta: "v1.9.2 • MediaFire",
+            meta: "49.7 MB",
             url: "https://www.mediafire.com/file/rxjy8w0qwua28e5/sarmadixvideo-v1.9.2.apk/file",
             primary: true
           },
           {
             label: "الهواتف الأقدم (32-bit / ARM32)",
-            meta: "v1.9.2 • MediaFire",
+            meta: "68.5 MB",
             url: "https://www.mediafire.com/file/bdxapnq69yph2el/sarmadixvideo-v1.9.2-arm32+(1).apk/file",
             primary: false
           }
         ]
       },
       {
-        id: "next-app",
-        name: "Sarmadix Text",
-        subtitle: "محرر نصوص وأكواد خفيف • قريباً",
+        id: "sarmadix-store",
+        name: "Sarmadix Store",
+        subtitle: "المتجر الرسمي لتحديث تطبيقاتك تلقائياً • قريباً",
         category: "soon",
-        icon: "📝",
+        icon: "♾",
         version: "قريباً",
         badgeText: "قريباً",
         badgeClass: "soon-badge",
         soon: true,
         description:
-          "محرر نصوص وأكواد مجاني بالكامل وبدون إعلانات مع تبويبات متعددة، دعم RTL/LTR، بحث واستبدال، وتلوين أكواد — يعمل أوفلاين حتى على الهواتف الأقدم.",
-        features: ["مجاني 100%", "بدون إعلانات", "دعم عربي RTL"],
+          "تطبيق متجر خفيف يجمع كل تطبيقات Sarmadix، يكشف معمارية هاتفك تلقائياً (64-bit / ARM32)، وينبّهك عند نزول أي تحديث جديد — مجاني وبدون إعلانات.",
+        features: ["تحديثات تلقائية", "كشف ARM32", "بدون إعلانات"],
         downloads: [
           {
             label: "تابع الإعلان على تلغرام",
