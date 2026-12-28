@@ -3,8 +3,42 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sarmadix — تطبيقات مجانية بدون إعلانات</title>
-  <meta name="description" content="الموقع الرسمي لتطبيقات Sarmadix لأندرويد: تطبيقات نظيفة ومجانية 100% بدون إعلانات وبدون اشتراكات." />
+  <title>Sarmadix — تطبيقات أندرويد مجانية بدون إعلانات | أوفلاين وخفيفة</title>
+  <meta name="description" content="الموقع الرسمي لشركة Sarmadix: تحميل تطبيقات أندرويد مجانية بدون إعلانات وبدون اشتراكات. تطبيقات أوفلاين خفيفة تشمل Sarmadix Video وSarmadix Arcade وSarmadix Journal وSarmadix Text وSarmadix Camera." />
+  <meta name="keywords" content="Sarmadix, تطبيقات أندرويد مجانية بدون إعلانات, تحميل تطبيقات أوفلاين خفيفة, Sarmadix Video, Sarmadix Arcade, Sarmadix Journal, Sarmadix Text, Sarmadix Camera, بديل تطبيقات جوجل" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://sarmadix.github.io/" />
+
+  <!-- Open Graph / Social Share Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://sarmadix.github.io/" />
+  <meta property="og:title" content="Sarmadix — تطبيقات أندرويد مجانية بدون إعلانات" />
+  <meta property="og:description" content="أكثر من 561 تحميلاً موثّقاً: تطبيقات أندرويد نظيفة وخفيفة وأوفلاين 100% بدون إعلانات وبدون اشتراكات." />
+  <meta property="og:site_name" content="Sarmadix" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@Sarmadix_" />
+  <meta name="twitter:title" content="Sarmadix — تطبيقات أندرويد مجانية بدون إعلانات" />
+  <meta name="twitter:description" content="تحميل تطبيقات أوفلاين خفيفة: Sarmadix Video وArcade وJournal وText." />
+
+  <!-- Structured Data (JSON-LD) for Google Rich Results -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Sarmadix",
+      "url": "https://sarmadix.github.io/",
+      "email": "sarmadix.official@gmail.com",
+      "founder": {
+        "@type": "Person",
+        "name": "حيدره علي خضر"
+      },
+      "sameAs": [
+        "https://t.me/sarmadix0",
+        "https://x.com/Sarmadix_"
+      ]
+    }
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
@@ -13,32 +47,22 @@
       --bg: #030605;
       --bg-elevated: #09100d;
       --card: rgba(13, 21, 18, 0.88);
-      --card-solid: #0c1411;
       --border: rgba(34, 197, 94, 0.2);
       --border-strong: rgba(74, 222, 128, 0.55);
       --green: #22c55e;
       --green-soft: #4ade80;
       --green-mint: #86efac;
       --green-glow: rgba(34, 197, 94, 0.28);
-      --cyan-accent: #38bdf8;
       --text: #f0fdf4;
       --muted: #93a39a;
       --warning-bg: rgba(245, 158, 11, 0.08);
       --warning-border: rgba(245, 158, 11, 0.32);
       --warning-text: #fbbf24;
       --radius: 22px;
-      --radius-sm: 14px;
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
 
     body {
       font-family: "Cairo", system-ui, -apple-system, sans-serif;
@@ -56,7 +80,6 @@
       overflow-x: hidden;
     }
 
-    /* Ambient floating emerald orb */
     .ambient-orb {
       position: fixed;
       top: -160px;
@@ -76,19 +99,11 @@
       100% { transform: translateX(-50%) scale(1.12); opacity: 1; }
     }
 
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
+    a { color: inherit; text-decoration: none; }
+    svg { display: block; flex-shrink: 0; }
 
-    .container {
-      width: 100%;
-      max-width: 1140px;
-      margin: 0 auto;
-      padding: 0 22px;
-    }
+    .container { width: 100%; max-width: 1140px; margin: 0 auto; padding: 0 22px; }
 
-    /* Sticky glass navbar */
     header {
       position: sticky;
       top: 0;
@@ -108,97 +123,41 @@
       opacity: 0.65;
     }
 
-    .nav {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 14px;
-      height: 70px;
-    }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: 14px; height: 70px; }
 
-    .brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 11px;
-      font-weight: 900;
-      font-size: 1.28rem;
-      letter-spacing: 0.5px;
-    }
+    .brand { display: inline-flex; align-items: center; gap: 11px; font-weight: 900; font-size: 1.28rem; letter-spacing: 0.5px; }
 
     .brand-mark {
-      width: 40px;
-      height: 40px;
-      border-radius: 13px;
-      display: grid;
-      place-items: center;
+      width: 40px; height: 40px; border-radius: 13px; display: grid; place-items: center;
       background: linear-gradient(145deg, #103220, #07130d);
-      border: 1px solid var(--border-strong);
-      color: var(--green-soft);
-      font-size: 1.4rem;
+      border: 1px solid var(--border-strong); color: var(--green-soft);
       box-shadow: 0 0 22px var(--green-glow), inset 0 1px 0 rgba(255, 255, 255, 0.12);
     }
 
-    .nav-actions {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .nav-link {
-      padding: 8px 15px;
-      border-radius: 11px;
-      font-size: 0.91rem;
-      font-weight: 700;
-      color: var(--muted);
-      transition: all 0.2s ease;
-    }
-
-    .nav-link:hover {
-      color: var(--text);
-      background: rgba(34, 197, 94, 0.08);
-    }
+    .nav-actions { display: flex; align-items: center; gap: 8px; }
+    .nav-link { padding: 8px 15px; border-radius: 11px; font-size: 0.91rem; font-weight: 700; color: var(--muted); transition: all 0.2s ease; }
+    .nav-link:hover { color: var(--text); background: rgba(34, 197, 94, 0.08); }
 
     .nav-tg {
+      display: inline-flex; align-items: center; gap: 7px;
       background: linear-gradient(135deg, rgba(34, 197, 94, 0.18), rgba(16, 185, 129, 0.1));
-      color: var(--green-mint);
-      border: 1px solid rgba(74, 222, 128, 0.35);
+      color: var(--green-mint); border: 1px solid rgba(74, 222, 128, 0.35);
       box-shadow: 0 4px 16px rgba(34, 197, 94, 0.14);
     }
+    .nav-tg:hover { background: rgba(34, 197, 94, 0.26); border-color: var(--border-strong); transform: translateY(-1px); }
 
-    .nav-tg:hover {
-      background: rgba(34, 197, 94, 0.26);
-      border-color: var(--border-strong);
-      transform: translateY(-1px);
-    }
-
-    /* Hero section */
-    .hero {
-      padding: 66px 0 42px;
-      text-align: center;
-    }
+    .hero { padding: 66px 0 42px; text-align: center; }
 
     .hero-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 9px;
-      padding: 7px 18px;
-      border-radius: 999px;
-      background: rgba(34, 197, 94, 0.1);
-      border: 1px solid rgba(74, 222, 128, 0.32);
-      color: var(--green-mint);
-      font-size: 0.88rem;
-      font-weight: 800;
-      margin-bottom: 22px;
+      display: inline-flex; align-items: center; gap: 9px; padding: 7px 18px; border-radius: 999px;
+      background: rgba(34, 197, 94, 0.1); border: 1px solid rgba(74, 222, 128, 0.32);
+      color: var(--green-mint); font-size: 0.88rem; font-weight: 800; margin-bottom: 22px;
       box-shadow: 0 0 24px rgba(34, 197, 94, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.08);
     }
 
     .hero-dot {
-      width: 9px;
-      height: 9px;
-      border-radius: 50%;
-      background: var(--green-soft);
-      box-shadow: 0 0 12px var(--green-soft);
-      animation: pulseDot 2.2s ease-in-out infinite;
+      width: 9px; height: 9px; border-radius: 50%; background: var(--green-soft);
+      box-shadow: 0 0 12px var(--green-soft); animation: pulseDot 2.2s ease-in-out infinite;
     }
 
     @keyframes pulseDot {
@@ -206,273 +165,96 @@
       50% { opacity: 0.5; transform: scale(0.82); }
     }
 
-    .hero h1 {
-      font-size: clamp(2.15rem, 5.4vw, 3.45rem);
-      font-weight: 900;
-      line-height: 1.24;
-      margin-bottom: 16px;
-      letter-spacing: -0.3px;
-    }
-
+    .hero h1 { font-size: clamp(2.15rem, 5.4vw, 3.45rem); font-weight: 900; line-height: 1.24; margin-bottom: 16px; letter-spacing: -0.3px; }
     .hero h1 span {
       background: linear-gradient(120deg, #4ade80, #22c55e, #86efac);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
+      -webkit-background-clip: text; background-clip: text; color: transparent;
       filter: drop-shadow(0 0 24px rgba(34, 197, 94, 0.35));
     }
 
-    .hero p {
-      max-width: 670px;
-      margin: 0 auto 32px;
-      color: var(--muted);
-      font-size: 1.08rem;
-    }
-
-    .hero-buttons {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 14px;
-      margin-bottom: 44px;
-    }
+    .hero p { max-width: 670px; margin: 0 auto 32px; color: var(--muted); font-size: 1.08rem; }
+    .hero-buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-bottom: 44px; }
 
     .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 9px;
-      padding: 13px 25px;
-      border-radius: 14px;
-      font-weight: 800;
-      font-size: 0.97rem;
-      border: 1px solid transparent;
-      cursor: pointer;
+      display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+      padding: 13px 25px; border-radius: 14px; font-weight: 800; font-size: 0.97rem;
+      border: 1px solid transparent; cursor: pointer;
       transition: transform 0.2s ease, box-shadow 0.22s ease, background 0.2s ease, border-color 0.2s ease;
     }
-
-    .btn:hover {
-      transform: translateY(-2px);
-    }
+    .btn:hover { transform: translateY(-2px); }
 
     .btn-primary {
-      background: linear-gradient(135deg, #4ade80, #22c55e, #16a34a);
-      color: #021208;
+      background: linear-gradient(135deg, #4ade80, #22c55e, #16a34a); color: #021208;
       box-shadow: 0 10px 28px rgba(34, 197, 94, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.35);
     }
-
-    .btn-primary:hover {
-      box-shadow: 0 14px 36px rgba(34, 197, 94, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.45);
-    }
+    .btn-primary:hover { box-shadow: 0 14px 36px rgba(34, 197, 94, 0.48); }
 
     .btn-outline {
-      background: rgba(12, 20, 17, 0.85);
-      color: var(--green-mint);
-      border-color: rgba(74, 222, 128, 0.3);
-      backdrop-filter: blur(8px);
+      background: rgba(12, 20, 17, 0.85); color: var(--green-mint);
+      border-color: rgba(74, 222, 128, 0.3); backdrop-filter: blur(8px);
     }
+    .btn-outline:hover { border-color: var(--border-strong); background: rgba(34, 197, 94, 0.12); }
 
-    .btn-outline:hover {
-      border-color: var(--border-strong);
-      background: rgba(34, 197, 94, 0.12);
-      box-shadow: 0 8px 24px rgba(34, 197, 94, 0.15);
-    }
-
-    /* Glass stats row */
-    .stats {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 14px;
-      max-width: 860px;
-      margin: 0 auto;
-    }
+    .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; max-width: 860px; margin: 0 auto; }
 
     .stat-box {
-      position: relative;
-      background: linear-gradient(180deg, rgba(16, 26, 22, 0.9), rgba(9, 14, 12, 0.9));
-      border: 1px solid rgba(34, 197, 94, 0.18);
-      border-radius: 18px;
-      padding: 18px 14px;
-      transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
-      overflow: hidden;
+      position: relative; background: linear-gradient(180deg, rgba(16, 26, 22, 0.9), rgba(9, 14, 12, 0.9));
+      border: 1px solid rgba(34, 197, 94, 0.18); border-radius: 18px; padding: 18px 14px;
+      transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease; overflow: hidden;
     }
-
     .stat-box::before {
-      content: "";
-      position: absolute;
-      inset: 0 18% auto 18%;
-      height: 1px;
+      content: ""; position: absolute; inset: 0 18% auto 18%; height: 1px;
       background: linear-gradient(90deg, transparent, rgba(74, 222, 128, 0.6), transparent);
     }
+    .stat-box:hover { transform: translateY(-3px); border-color: var(--border-strong); box-shadow: 0 14px 30px rgba(0, 0, 0, 0.4), 0 0 20px rgba(34, 197, 94, 0.12); }
 
-    .stat-box:hover {
-      transform: translateY(-3px);
-      border-color: var(--border-strong);
-      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.4), 0 0 20px rgba(34, 197, 94, 0.12);
-    }
+    .stat-value { font-size: 1.72rem; font-weight: 900; color: var(--green-soft); line-height: 1.2; text-shadow: 0 0 18px rgba(34, 197, 94, 0.25); }
+    .stat-label { font-size: 0.85rem; color: var(--muted); margin-top: 3px; font-weight: 600; }
 
-    .stat-value {
-      font-size: 1.72rem;
-      font-weight: 900;
-      color: var(--green-soft);
-      line-height: 1.2;
-      text-shadow: 0 0 18px rgba(34, 197, 94, 0.25);
-    }
-
-    .stat-label {
-      font-size: 0.85rem;
-      color: var(--muted);
-      margin-top: 3px;
-      font-weight: 600;
-    }
-
-    /* Catalog section */
-    .catalog-section {
-      padding: 54px 0 30px;
-    }
-
-    .section-head {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      margin-bottom: 22px;
-    }
-
-    .section-head h2 {
-      font-size: 1.68rem;
-      font-weight: 900;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
+    .catalog-section { padding: 54px 0 30px; }
+    .section-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 22px; }
+    .section-head h2 { font-size: 1.68rem; font-weight: 900; display: flex; align-items: center; gap: 10px; }
     .section-head h2::before {
-      content: "";
-      width: 6px;
-      height: 24px;
-      border-radius: 99px;
-      background: linear-gradient(180deg, var(--green-soft), #15803d);
-      box-shadow: 0 0 12px var(--green-glow);
+      content: ""; width: 6px; height: 24px; border-radius: 99px;
+      background: linear-gradient(180deg, var(--green-soft), #15803d); box-shadow: 0 0 12px var(--green-glow);
     }
 
-    .controls {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 12px;
-      width: 100%;
-    }
-
-    .search-box {
-      flex: 1;
-      min-width: 230px;
-      position: relative;
-    }
-
+    .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; width: 100%; }
+    .search-box { flex: 1; min-width: 230px; position: relative; }
     .search-box input {
-      width: 100%;
-      padding: 13px 18px 13px 44px;
-      border-radius: 14px;
-      border: 1px solid var(--border);
-      background: rgba(11, 18, 15, 0.9);
-      color: var(--text);
-      font-family: inherit;
-      font-size: 0.96rem;
-      outline: none;
-      transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+      width: 100%; padding: 13px 18px 13px 44px; border-radius: 14px;
+      border: 1px solid var(--border); background: rgba(11, 18, 15, 0.9); color: var(--text);
+      font-family: inherit; font-size: 0.96rem; outline: none; transition: border-color 0.2s ease, box-shadow 0.2s ease;
     }
+    .search-box input:focus { border-color: var(--border-strong); background: #0d1713; box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.16); }
+    .search-icon { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: var(--muted); pointer-events: none; }
 
-    .search-box input:focus {
-      border-color: var(--border-strong);
-      background: #0d1713;
-      box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.16);
-    }
-
-    .search-icon {
-      position: absolute;
-      left: 15px;
-      top: 50%;
-      transform: translateY(-50%);
-      color: var(--muted);
-      pointer-events: none;
-      font-size: 1rem;
-    }
-
-    .filters {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
+    .filters { display: flex; flex-wrap: wrap; gap: 8px; }
     .filter-btn {
-      padding: 10px 18px;
-      border-radius: 999px;
-      background: rgba(11, 18, 15, 0.85);
-      border: 1px solid rgba(255, 255, 255, 0.09);
-      color: var(--muted);
-      font-family: inherit;
-      font-size: 0.91rem;
-      font-weight: 700;
-      cursor: pointer;
-      transition: all 0.2s ease;
+      padding: 10px 18px; border-radius: 999px; background: rgba(11, 18, 15, 0.85);
+      border: 1px solid rgba(255, 255, 255, 0.09); color: var(--muted);
+      font-family: inherit; font-size: 0.91rem; font-weight: 700; cursor: pointer; transition: all 0.2s ease;
     }
-
-    .filter-btn:hover {
-      color: var(--text);
-      border-color: var(--border);
-    }
-
+    .filter-btn:hover { color: var(--text); border-color: var(--border); }
     .filter-btn.active {
       background: linear-gradient(135deg, rgba(34, 197, 94, 0.22), rgba(16, 185, 129, 0.12));
-      color: var(--green-mint);
-      border-color: var(--border-strong);
-      box-shadow: 0 0 18px rgba(34, 197, 94, 0.2);
+      color: var(--green-mint); border-color: var(--border-strong); box-shadow: 0 0 18px rgba(34, 197, 94, 0.2);
     }
 
-    /* Transparency notice */
     .notice {
-      display: flex;
-      align-items: flex-start;
-      gap: 13px;
-      padding: 15px 20px;
-      margin: 20px 0 28px;
-      border-radius: 16px;
-      background: var(--warning-bg);
-      border: 1px solid var(--warning-border);
-      color: #fde68a;
-      font-size: 0.93rem;
-      backdrop-filter: blur(8px);
+      display: flex; align-items: flex-start; gap: 13px; padding: 15px 20px; margin: 20px 0 28px;
+      border-radius: 16px; background: var(--warning-bg); border: 1px solid var(--warning-border);
+      color: #fde68a; font-size: 0.93rem; backdrop-filter: blur(8px);
     }
+    .notice strong { color: var(--warning-text); }
+    .notice a { color: var(--green-soft); text-decoration: underline; font-weight: 700; }
 
-    .notice strong {
-      color: var(--warning-text);
-    }
-
-    .notice a {
-      color: var(--green-soft);
-      text-decoration: underline;
-      font-weight: 700;
-    }
-
-    /* App Cards Grid */
-    .apps-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
-      gap: 20px;
-    }
+    .apps-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 20px; }
 
     .app-card {
       background: linear-gradient(165deg, rgba(16, 26, 22, 0.95), rgba(7, 12, 10, 0.96));
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 24px;
-      display: flex;
-      flex-direction: column;
-      gap: 15px;
-      position: relative;
-      overflow: hidden;
+      border: 1px solid var(--border); border-radius: var(--radius); padding: 24px;
+      display: flex; flex-direction: column; gap: 15px; position: relative; overflow: hidden;
       backdrop-filter: blur(12px);
       transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease, box-shadow 0.25s ease;
       animation: cardIn 0.45s ease both;
@@ -484,305 +266,122 @@
     }
 
     .app-card::before {
-      content: "";
-      position: absolute;
-      inset: 0 0 auto 0;
-      height: 2px;
-      background: linear-gradient(90deg, transparent, var(--green-soft), transparent);
-      opacity: 0.55;
-      transition: opacity 0.25s ease;
+      content: ""; position: absolute; inset: 0 0 auto 0; height: 2px;
+      background: linear-gradient(90deg, transparent, var(--green-soft), transparent); opacity: 0.55;
     }
-
-    .app-card::after {
-      content: "";
-      position: absolute;
-      top: -60%;
-      left: -40%;
-      width: 180%;
-      height: 120%;
-      background: radial-gradient(circle at 30% 20%, rgba(34, 197, 94, 0.08), transparent 55%);
-      pointer-events: none;
-      opacity: 0;
-      transition: opacity 0.3s ease;
-    }
-
     .app-card:hover {
-      transform: translateY(-6px);
-      border-color: var(--border-strong);
+      transform: translateY(-6px); border-color: var(--border-strong);
       box-shadow: 0 22px 44px rgba(0, 0, 0, 0.55), 0 0 28px rgba(34, 197, 94, 0.16);
     }
+    .app-card.featured { border-color: rgba(74, 222, 128, 0.42); box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35), 0 0 24px rgba(34, 197, 94, 0.08); }
+    .app-card.soon { border-style: dashed; background: rgba(9, 14, 12, 0.65); }
 
-    .app-card:hover::before,
-    .app-card:hover::after {
-      opacity: 1;
-    }
-
-    .app-card.featured {
-      border-color: rgba(74, 222, 128, 0.42);
-      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35), 0 0 24px rgba(34, 197, 94, 0.08);
-    }
-
-    .app-card.soon {
-      border-style: dashed;
-      background: rgba(9, 14, 12, 0.65);
-    }
-
-    .app-top {
-      display: flex;
-      align-items: center;
-      gap: 15px;
-      position: relative;
-      z-index: 1;
-    }
-
+    .app-top { display: flex; align-items: center; gap: 15px; position: relative; z-index: 1; }
     .app-icon {
-      width: 60px;
-      height: 60px;
-      border-radius: 17px;
-      display: grid;
-      place-items: center;
-      font-size: 1.85rem;
+      width: 58px; height: 58px; border-radius: 17px; display: grid; place-items: center;
+      color: var(--green-soft);
       background: linear-gradient(145deg, #133522, #08150e);
-      border: 1px solid rgba(74, 222, 128, 0.32);
-      flex-shrink: 0;
+      border: 1px solid rgba(74, 222, 128, 0.32); flex-shrink: 0;
       box-shadow: 0 8px 22px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.1);
     }
 
-    .app-title-wrap {
-      flex: 1;
-      min-width: 0;
-    }
-
-    .app-title-row {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-
-    .app-title {
-      font-size: 1.28rem;
-      font-weight: 900;
-      color: var(--text);
-    }
+    .app-title-wrap { flex: 1; min-width: 0; }
+    .app-title-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .app-title { font-size: 1.28rem; font-weight: 900; color: var(--text); }
 
     .version-badge {
-      font-size: 0.76rem;
-      font-weight: 800;
-      padding: 3px 10px;
-      border-radius: 999px;
-      background: rgba(34, 197, 94, 0.16);
-      color: var(--green-mint);
-      border: 1px solid rgba(74, 222, 128, 0.38);
+      font-size: 0.76rem; font-weight: 800; padding: 3px 10px; border-radius: 999px;
+      background: rgba(34, 197, 94, 0.16); color: var(--green-mint); border: 1px solid rgba(74, 222, 128, 0.38);
     }
-
     .version-badge.new {
-      background: rgba(56, 189, 248, 0.15);
-      color: #7dd3fc;
-      border-color: rgba(56, 189, 248, 0.45);
+      background: rgba(56, 189, 248, 0.15); color: #7dd3fc; border-color: rgba(56, 189, 248, 0.45);
       box-shadow: 0 0 12px rgba(56, 189, 248, 0.18);
     }
+    .version-badge.soon-badge { background: rgba(148, 163, 155, 0.14); color: var(--muted); border-color: rgba(148, 163, 155, 0.28); }
 
-    .version-badge.soon-badge {
-      background: rgba(148, 163, 155, 0.14);
-      color: var(--muted);
-      border-color: rgba(148, 163, 155, 0.28);
+    .app-subtitle { font-size: 0.88rem; color: var(--muted); margin-top: 2px; }
+    .app-desc { color: #d1ddd6; font-size: 0.95rem; line-height: 1.72; }
+
+    .app-shots {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px;
+    }
+    .app-shots img {
+      width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 10px;
+      border: 1px solid rgba(74, 222, 128, 0.22); background: #050a08;
     }
 
-    .app-subtitle {
-      font-size: 0.88rem;
-      color: var(--muted);
-      margin-top: 2px;
-    }
-
-    .app-desc {
-      color: #d1ddd6;
-      font-size: 0.95rem;
-      line-height: 1.72;
-      position: relative;
-      z-index: 1;
-    }
-
-    .features {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 7px;
-      position: relative;
-      z-index: 1;
-    }
-
+    .features { display: flex; flex-wrap: wrap; gap: 7px; }
     .pill {
-      font-size: 0.79rem;
-      font-weight: 700;
-      padding: 4px 11px;
-      border-radius: 9px;
-      background: rgba(34, 197, 94, 0.06);
-      border: 1px solid rgba(74, 222, 128, 0.16);
-      color: #bbf7d0;
+      font-size: 0.79rem; font-weight: 700; padding: 4px 11px; border-radius: 9px;
+      background: rgba(34, 197, 94, 0.06); border: 1px solid rgba(74, 222, 128, 0.16); color: #bbf7d0;
     }
 
-    .downloads {
-      margin-top: auto;
-      display: flex;
-      flex-direction: column;
-      gap: 9px;
-      padding-top: 10px;
-      position: relative;
-      z-index: 1;
-    }
+    .downloads { margin-top: auto; display: flex; flex-direction: column; gap: 9px; padding-top: 10px; }
 
     .dl-btn {
-      width: 100%;
-      padding: 12px 17px;
-      border-radius: 13px;
-      font-size: 0.93rem;
-      font-weight: 800;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      transition: all 0.2s ease;
+      width: 100%; padding: 12px 17px; border-radius: 13px; font-size: 0.93rem; font-weight: 800;
+      display: flex; align-items: center; justify-content: space-between; gap: 10px; transition: all 0.2s ease;
     }
-
     .dl-btn.primary {
-      background: linear-gradient(135deg, #4ade80, #22c55e, #16a34a);
-      color: #021208;
+      background: linear-gradient(135deg, #4ade80, #22c55e, #16a34a); color: #021208;
       box-shadow: 0 6px 20px rgba(34, 197, 94, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.35);
     }
-
-    .dl-btn.primary:hover {
-      filter: brightness(1.07);
-      transform: translateY(-2px);
-      box-shadow: 0 10px 26px rgba(34, 197, 94, 0.34);
-    }
+    .dl-btn.primary:hover { filter: brightness(1.07); transform: translateY(-2px); box-shadow: 0 10px 26px rgba(34, 197, 94, 0.34); }
 
     .dl-btn.secondary {
-      background: rgba(34, 197, 94, 0.08);
-      color: var(--green-mint);
-      border: 1px solid rgba(74, 222, 128, 0.25);
+      background: rgba(34, 197, 94, 0.08); color: var(--green-mint); border: 1px solid rgba(74, 222, 128, 0.25);
     }
+    .dl-btn.secondary:hover { background: rgba(34, 197, 94, 0.16); border-color: var(--border-strong); transform: translateY(-1px); }
 
-    .dl-btn.secondary:hover {
-      background: rgba(34, 197, 94, 0.16);
-      border-color: var(--border-strong);
-      transform: translateY(-1px);
-    }
+    .dl-meta { font-size: 0.78rem; opacity: 0.88; font-weight: 700; white-space: nowrap; }
 
-    .dl-meta {
-      font-size: 0.78rem;
-      opacity: 0.88;
-      font-weight: 700;
-      white-space: nowrap;
+    .card-tg-link {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      font-size: 0.82rem; font-weight: 700; color: var(--muted); padding-top: 4px;
+      transition: color 0.2s ease;
     }
+    .card-tg-link:hover { color: var(--green-soft); }
 
     .empty-state {
-      grid-column: 1 / -1;
-      text-align: center;
-      padding: 46px 16px;
-      color: var(--muted);
-      border: 1px dashed var(--border);
-      border-radius: var(--radius);
-      background: rgba(11, 18, 15, 0.5);
+      grid-column: 1 / -1; text-align: center; padding: 46px 16px; color: var(--muted);
+      border: 1px dashed var(--border); border-radius: var(--radius); background: rgba(11, 18, 15, 0.5);
     }
 
-    /* Promises */
-    .promises {
-      padding: 48px 0 28px;
-    }
-
-    .promises-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-    }
-
+    .promises { padding: 48px 0 28px; }
+    .promises-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
     .promise-card {
       background: linear-gradient(180deg, rgba(13, 21, 18, 0.88), rgba(8, 13, 11, 0.92));
-      border: 1px solid rgba(34, 197, 94, 0.16);
-      border-radius: 18px;
-      padding: 24px;
+      border: 1px solid rgba(34, 197, 94, 0.16); border-radius: 18px; padding: 24px;
       transition: transform 0.22s ease, border-color 0.22s ease;
     }
-
-    .promise-card:hover {
-      transform: translateY(-3px);
-      border-color: var(--border-strong);
+    .promise-card:hover { transform: translateY(-3px); border-color: var(--border-strong); }
+    .promise-icon {
+      width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center;
+      color: var(--green-soft); background: rgba(34, 197, 94, 0.1);
+      border: 1px solid rgba(74, 222, 128, 0.25); margin-bottom: 12px;
     }
+    .promise-card h3 { font-size: 1.12rem; font-weight: 800; color: var(--green-soft); margin-bottom: 8px; }
+    .promise-card p { font-size: 0.93rem; color: var(--muted); line-height: 1.7; }
 
-    .promise-card h3 {
-      font-size: 1.12rem;
-      font-weight: 800;
-      color: var(--green-soft);
-      margin-bottom: 8px;
-    }
-
-    .promise-card p {
-      font-size: 0.93rem;
-      color: var(--muted);
-      line-height: 1.7;
-    }
-
-    /* Footer */
     footer {
-      margin-top: 58px;
-      padding: 32px 0 40px;
-      border-top: 1px solid rgba(34, 197, 94, 0.14);
-      background: linear-gradient(180deg, transparent, rgba(16, 36, 24, 0.18));
-      color: var(--muted);
-      font-size: 0.92rem;
+      margin-top: 58px; padding: 32px 0 40px; border-top: 1px solid rgba(34, 197, 94, 0.14);
+      background: linear-gradient(180deg, transparent, rgba(16, 36, 24, 0.18)); color: var(--muted); font-size: 0.92rem;
     }
-
-    .footer-inner {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 18px;
-    }
-
-    .footer-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
+    .footer-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 10px; }
     .footer-links a {
-      padding: 8px 15px;
-      border-radius: 11px;
-      background: rgba(12, 20, 17, 0.9);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      color: var(--text);
-      font-weight: 700;
-      font-size: 0.88rem;
+      padding: 8px 15px; border-radius: 11px; background: rgba(12, 20, 17, 0.9);
+      border: 1px solid rgba(255, 255, 255, 0.08); color: var(--text); font-weight: 700; font-size: 0.88rem;
       transition: all 0.2s ease;
     }
-
-    .footer-links a:hover {
-      border-color: var(--border-strong);
-      color: var(--green-soft);
-      transform: translateY(-1px);
-    }
+    .footer-links a:hover { border-color: var(--border-strong); color: var(--green-soft); transform: translateY(-1px); }
 
     @media (max-width: 720px) {
-      .stats {
-        grid-template-columns: repeat(2, 1fr);
-      }
-
-      .promises-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .nav-link.hide-mobile {
-        display: none;
-      }
-
-      .hero {
-        padding-top: 42px;
-      }
-
-      .apps-grid {
-        grid-template-columns: 1fr;
-      }
+      .stats { grid-template-columns: repeat(2, 1fr); }
+      .promises-grid { grid-template-columns: 1fr; }
+      .nav-link.hide-mobile { display: none; }
+      .hero { padding-top: 42px; }
+      .apps-grid { grid-template-columns: 1fr; }
     }
   </style>
 </head>
@@ -791,14 +390,23 @@
 
   <header>
     <div class="container nav">
-      <a class="brand" href="#top">
-        <span class="brand-mark">♾</span>
+      <a class="brand" href="#top" aria-label="Sarmadix الرئيسية">
+        <span class="brand-mark">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18.178 8c5.096 0 5.096 8 0 8-5.095 0-7.133-8-12.739-8-4.585 0-4.585 8 0 8 5.606 0 7.644-8 12.74-8Z"/>
+          </svg>
+        </span>
         <span>Sarmadix</span>
       </a>
       <nav class="nav-actions">
         <a class="nav-link hide-mobile" href="#apps">التطبيقات</a>
         <a class="nav-link hide-mobile" href="#why">لماذا نحن</a>
-        <a class="nav-link nav-tg" href="https://t.me/sarmadix0" target="_blank" rel="noopener">قناة تلغرام (40+)</a>
+        <a class="nav-link nav-tg" href="https://t.me/sarmadix0" target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/>
+          </svg>
+          <span>تلغرام (60+)</span>
+        </a>
       </nav>
     </div>
   </header>
@@ -812,16 +420,21 @@
       <h1>تطبيقات نظيفة… <span>بدون إعلانات</span> وبدون اشتراكات</h1>
       <p>
         الموقع الرسمي لتحميل تطبيقات <strong>Sarmadix</strong> لأندرويد مباشرة.
-        نبني أدوات وألعاباً خفيفة تحترم وقتك وخصوصيتك وتعمل بأعلى كفاءة حتى على الهواتف الأقدم.
+        نبني أدوات وألعاباً أوفلاين خفيفة تحترم وقتك وخصوصيتك وتعمل بأعلى كفاءة حتى على الهواتف الأقدم.
       </p>
       <div class="hero-buttons">
         <a href="#apps" class="btn btn-primary">تصفّح التطبيقات ↓</a>
-        <a href="https://t.me/sarmadix0" target="_blank" rel="noopener" class="btn btn-outline">قناة تلغرام (تنزيل مباشر بلا نوافذ)</a>
+        <a href="https://t.me/sarmadix0" target="_blank" rel="noopener" class="btn btn-outline">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/>
+          </svg>
+          <span>قناة تلغرام (تنزيل مباشر بلا نوافذ)</span>
+        </a>
       </div>
 
       <div class="stats">
         <div class="stat-box">
-          <div class="stat-value">+501</div>
+          <div class="stat-value">+561</div>
           <div class="stat-label">تحميل موثّق</div>
         </div>
         <div class="stat-box">
@@ -847,7 +460,11 @@
       <div class="controls">
         <div class="search-box">
           <input type="search" id="searchInput" placeholder="ابحث عن تطبيق أو ميزة..." aria-label="ابحث عن تطبيق" />
-          <span class="search-icon">🔍</span>
+          <span class="search-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+            </svg>
+          </span>
         </div>
         <div class="filters" role="tablist" aria-label="تصنيف التطبيقات">
           <button class="filter-btn active" data-filter="all">الكل</button>
@@ -858,7 +475,9 @@
       </div>
 
       <div class="notice">
-        <span>ℹ️</span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fbbf24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px;">
+          <circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/>
+        </svg>
         <div>
           <strong>تنويه شفافية:</strong>
           صفحات التحميل على <strong>MediaFire</strong> تعرض إعلاناتها المنبثقة الخاصة (وليست من تطبيقات Sarmadix).
@@ -873,15 +492,30 @@
     <section id="why" class="promises">
       <div class="promises-grid">
         <div class="promise-card">
-          <h3>🚫 صفر إعلانات</h3>
+          <div class="promise-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/>
+            </svg>
+          </div>
+          <h3>صفر إعلانات</h3>
           <p>لا إعلانات منبثقة، لا بانرات، ولا انتظار إجباري داخل أي تطبيق من Sarmadix.</p>
         </div>
         <div class="promise-card">
-          <h3>⚡ خفيفة وتعمل على الجميع</h3>
+          <div class="promise-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/>
+            </svg>
+          </div>
+          <h3>خفيفة وتعمل على الجميع</h3>
           <p>نهتم بالأجهزة الحديثة والقديمة على حد سواء (مثل نسخ ARM32 والتطبيقات الأوفلاين الخفيفة).</p>
         </div>
         <div class="promise-card">
-          <h3>🔒 خصوصية حقيقية</h3>
+          <div class="promise-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+            </svg>
+          </div>
+          <h3>خصوصية حقيقية</h3>
           <p>لا نطلب صلاحيات غير ضرورية، ولا نرسل بياناتك لأي خوادم خارجية — هاتفك ملكك وحدك.</p>
         </div>
       </div>
@@ -900,8 +534,20 @@
   </footer>
 
   <script>
+    // أيقونات SVG نظيفة بدلاً من الإيموجي
+    const ICONS = {
+      journal: `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/><path d="M8 7h6"/><path d="M8 11h8"/></svg>`,
+      video: `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>`,
+      arcade: `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><line x1="6" x2="10" y1="12" y2="12"/><line x1="8" x2="8" y1="10" y2="14"/><line x1="15" x2="15.01" y1="13" y2="13"/><line x1="18" x2="18.01" y1="11" y2="11"/><rect width="20" height="12" x="2" y="6" rx="2"/></svg>`,
+      text: `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>`,
+      camera: `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>`,
+      store: `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18.178 8c5.096 0 5.096 8 0 8-5.095 0-7.133-8-12.739-8-4.585 0-4.585 8 0 8 5.606 0 7.644-8 12.74-8Z"/></svg>`,
+      tgSmall: `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>`
+    };
+
     // =========================================================================
-    // لإضافة تطبيق جديد مستقبلاً: انسخ أي عنصر {} داخل القائمة وأضفه هنا!
+    // لإضافة صور شاشات لأي تطبيق: ارفع الصور داخل مجلد screenshots/ وأضف
+    // مصفوفة screenshots: ["screenshots/video-1.png", ...] داخل عنصر التطبيق!
     // =========================================================================
     const APPS = [
       {
@@ -909,18 +555,19 @@
         name: "Sarmadix Journal",
         subtitle: "دفتر يوميات خاص • 100% أوفلاين بدون إذن إنترنت",
         category: "tools",
-        icon: "📓",
+        icon: ICONS.journal,
         version: "v1.0.0",
         badgeText: "جديد v1.0.0",
         badgeClass: "new",
         featured: true,
+        screenshots: [],
         description:
           "بديل خفيف وآمن لتطبيق دفتر اليوميات يعمل على كل هواتف أندرويد: بدون إنترنت وبدون إذن إنترنت أصلاً، صور وملاحظات صوتية، تقويم المزاج وإحصائيات، أفكار للكتابة، تنسيق سريع، تذكير يومي، قفل برمز PIN، ونسخ احتياطي محلي.",
-        features: ["بدون إذن إنترنت", "تقويم المزاج", "قفل PIN", "صور وصوت", "AMOLED"],
+        features: ["2.12 MB فقط", "بدون إذن إنترنت", "تقويم المزاج", "قفل PIN", "AMOLED"],
         downloads: [
           {
             label: "تحميل APK (v1.0.0)",
-            meta: "MediaFire",
+            meta: "2.12 MB • MediaFire",
             url: "https://www.mediafire.com/file/gy1mjziypqchjq6/SarmadixJournal-1.0.0-release.apk/file",
             primary: true
           }
@@ -931,31 +578,26 @@
         name: "Sarmadix Video",
         subtitle: "تنزيل الفيديو والصوت • مكتبة ذكية أوفلاين",
         category: "tools",
-        icon: "📥",
+        icon: ICONS.video,
         version: "v2.0.0",
         badgeText: "تحديث v2.0.0",
         badgeClass: "",
         featured: true,
+        screenshots: [],
         description:
           "أكبر تحديث لتطبيق Sarmadix Video: معاينة الرابط قبل التنزيل، زر MP3، حفظ تلقائي من الحافظة وسجل آخر 10 روابط، وضع سطح المكتب وحجب النوافذ المنبثقة، كوكيز، إشعارات تفصيلية، وضع AMOLED، قفل المكتبة بالـ PIN والبصمة، ونسخ احتياطي — مجاني 100% وبدون إعلانات.",
         features: ["معاينة + MP3", "AMOLED", "قفل PIN وبصمة", "سطح المكتب وكوكيز", "بدون إعلانات"],
         downloads: [
           {
             label: "أندرويد 9 فأحدث (64-bit)",
-            meta: "49.7 MB • MediaFire",
+            meta: "49.75 MB • MediaFire",
             url: "https://www.mediafire.com/file/djahvnrna2hvd63/sarmadixvideo-v2.0.0.apk/file",
             primary: true
           },
           {
             label: "الهواتف الأقدم (32-bit / ARM32)",
-            meta: "68.5 MB • MediaFire",
+            meta: "68.50 MB • MediaFire",
             url: "https://www.mediafire.com/file/1ydev2vn00w9p9l/sarmadixvideo-v2.0.0-arm32.apk/file",
-            primary: false
-          },
-          {
-            label: "تحميل مباشر بدون إعلانات (تلغرام)",
-            meta: "@sarmadix0",
-            url: "https://t.me/sarmadix0",
             primary: false
           }
         ]
@@ -965,10 +607,11 @@
         name: "Sarmadix Arcade",
         subtitle: "28 لعبة كلاسيكية وألغاز وأركيد • أوفلاين",
         category: "games",
-        icon: "🎮",
+        icon: ICONS.arcade,
         version: "v1.3.0",
         badgeText: "218 KB فقط",
         badgeClass: "",
+        screenshots: [],
         description:
           "28 لعبة كاملة في تطبيق واحد بدون إنترنت وبدون إعلانات: الشطرنج، الداما، سوليتير، كلمات متقاطعة، تيتريس، 2048، سودوكو، كاسحة الألغام، حرب الفضاء، الرماية، كرة السلة والمزيد — مع تحديات يومية، إنجازات، مستويات XP، 4 ثيمات، عربي/إنجليزي، ووضع لاعبين!",
         features: ["28 لعبة", "218 KB فقط", "وضع لاعبين 2P", "تحديات يومية وXP", "بدون إعلانات"],
@@ -986,13 +629,14 @@
         name: "Sarmadix Text",
         subtitle: "محرر نصوص وأكواد خفيف • أوفلاين",
         category: "tools",
-        icon: "📝",
+        icon: ICONS.text,
         version: "v1.0.0",
         badgeText: "v1.0.0",
         badgeClass: "",
+        screenshots: [],
         description:
           "محرر نصوص وأكواد مجاني بالكامل و100% أوفلاين: تبويبات متعددة، حفظ بامتدادات حقيقية (.py, .html, .json, .md...)، تلوين أكواد، أرقام أسطر، تبديل RTL/LTR، بحث واستبدال، معاينة، وحفظ تلقائي.",
-        features: ["تلوين أكواد", "RTL / LTR", "تبويبات متعددة", "100% أوفلاين", "بدون إعلانات"],
+        features: ["1.37 MB فقط", "تلوين أكواد", "RTL / LTR", "تبويبات متعددة", "بدون إعلانات"],
         downloads: [
           {
             label: "تحميل APK (v1.0.0)",
@@ -1003,15 +647,39 @@
         ]
       },
       {
+        id: "sarmadix-camera",
+        name: "Sarmadix Camera",
+        subtitle: "كاميرا خفيفة سريعة • تحكم يدوي وقارئ QR وخصوصية",
+        category: "soon",
+        icon: ICONS.camera,
+        version: "قريباً",
+        badgeText: "قريباً v1.0.0",
+        badgeClass: "soon-badge",
+        soon: true,
+        screenshots: [],
+        description:
+          "كاميرا أندرويد 100% أوفلاين بدون إذن إنترنت وبدون إعلانات: وضع احترافي (ISO/الغالق/التركيز/توازن اللون)، ميزان أفق، فيديو مع مساحة التخزين المتبقية، قارئ QR أوفلاين، فلاتر مباشرة، وإزالة GPS وبيانات EXIF تلقائياً.",
+        features: ["تحكم يدوي Pro", "قارئ QR أوفلاين", "إزالة GPS/EXIF", "بدون إعلانات"],
+        downloads: [
+          {
+            label: "تابع الإطلاق على تلغرام",
+            meta: "@sarmadix0",
+            url: "https://t.me/sarmadix0",
+            primary: false
+          }
+        ]
+      },
+      {
         id: "sarmadix-store",
         name: "Sarmadix Store",
         subtitle: "المتجر الرسمي لتحديث تطبيقاتك تلقائياً • قريباً",
         category: "soon",
-        icon: "♾",
+        icon: ICONS.store,
         version: "قريباً",
         badgeText: "قريباً",
         badgeClass: "soon-badge",
         soon: true,
+        screenshots: [],
         description:
           "تطبيق متجر خفيف يجمع كل تطبيقات Sarmadix، يكشف معمارية هاتفك تلقائياً (64-bit / ARM32)، وينبّهك عند نزول أي تحديث جديد — مجاني وبدون إعلانات.",
         features: ["تحديثات تلقائية", "كشف ARM32", "بدون إعلانات"],
@@ -1057,7 +725,7 @@
           (app, idx) => `
         <article class="app-card ${app.soon ? "soon" : ""} ${app.featured ? "featured" : ""}" style="animation-delay:${idx * 55}ms">
           <div class="app-top">
-            <div class="app-icon">${app.icon}</div>
+            <div class="app-icon" aria-hidden="true">${app.icon}</div>
             <div class="app-title-wrap">
               <div class="app-title-row">
                 <h3 class="app-title">${app.name}</h3>
@@ -1067,6 +735,11 @@
             </div>
           </div>
           <p class="app-desc">${app.description}</p>
+          ${
+            app.screenshots && app.screenshots.length
+              ? `<div class="app-shots">${app.screenshots.map((s) => `<img src="${s}" alt="لقطة شاشة من ${app.name}" loading="lazy" />`).join("")}</div>`
+              : ""
+          }
           <div class="features">
             ${(app.features || []).map((f) => `<span class="pill">${f}</span>`).join("")}
           </div>
@@ -1080,6 +753,11 @@
               </a>`
               )
               .join("")}
+            ${
+              !app.soon
+                ? `<a class="card-tg-link" href="https://t.me/sarmadix0" target="_blank" rel="noopener">${ICONS.tgSmall}<span>تنزيل مباشر وتحديثات على تلغرام</span></a>`
+                : ""
+            }
           </div>
         </article>`
         )
