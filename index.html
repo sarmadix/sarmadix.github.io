@@ -137,11 +137,11 @@
     }
 
     .nav-actions { display: flex; align-items: center; gap: 8px; }
-    .nav-link { padding: 8px 15px; border-radius: 11px; font-size: 0.91rem; font-weight: 700; color: var(--muted); transition: all 0.2s ease; }
+    .nav-link { padding: 8px 14px; border-radius: 11px; font-size: 0.91rem; font-weight: 700; color: var(--muted); transition: all 0.2s ease; white-space: nowrap; }
     .nav-link:hover { color: var(--text); background: rgba(34, 197, 94, 0.08); }
 
     .nav-tg {
-      display: inline-flex; align-items: center; gap: 7px;
+      display: inline-flex; align-items: center; gap: 7px; white-space: nowrap; flex-shrink: 0;
       background: linear-gradient(135deg, rgba(34, 197, 94, 0.18), rgba(16, 185, 129, 0.1));
       color: var(--green-mint); border: 1px solid rgba(74, 222, 128, 0.35);
       box-shadow: 0 4px 16px rgba(34, 197, 94, 0.14);
@@ -378,7 +378,14 @@
     }
     .footer-links a:hover { border-color: var(--border-strong); color: var(--green-soft); transform: translateY(-1px); }
 
+    .show-mobile { display: none; }
     @media (max-width: 720px) {
+      .hide-mobile { display: none !important; }
+      .show-mobile { display: inline; }
+      .nav { height: 64px; gap: 10px; }
+      .brand { font-size: 1.12rem; gap: 8px; }
+      .brand-mark { width: 34px; height: 34px; border-radius: 10px; }
+      .nav-link { padding: 7px 11px; font-size: 0.85rem; }
       .stats { grid-template-columns: repeat(2, 1fr); }
       .promises-grid { grid-template-columns: 1fr; }
       .nav-link.hide-mobile { display: none; }
@@ -403,7 +410,7 @@
       <nav class="nav-actions">
         <a class="nav-link hide-mobile" href="#apps">التطبيقات</a>
         <a class="nav-link hide-mobile" href="#why">لماذا نحن</a>
-        <a class="nav-link" href="about.html">من نحن | About Sarmadix</a>
+        <a class="nav-link" href="about.html"><span class="hide-mobile">من نحن | About Sarmadix</span><span class="show-mobile">من نحن</span></a>
         <a class="nav-link nav-tg" href="https://t.me/sarmadix0" target="_blank" rel="noopener">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/>
